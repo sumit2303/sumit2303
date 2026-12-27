@@ -5,31 +5,46 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="/vite.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sumit Kumar | Senior Game Tools Engineer</title>
+  <title>Sumit Kumar | Lead AI &amp; Platform Engineer</title>
+  <meta name="description" content="Lead AI & Platform Engineer with 13+ years architecting multi-tenant LLM gateways, durable agent runtimes, developer platforms, and real-time spatial & computer vision systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./style.css" />
 </head>
 
 <body>
-  <canvas id="webgl"></canvas>
+  <canvas id="webgl" aria-hidden="true"></canvas>
 
-  <nav class="navbar">
-    <div class="logo">SUMIT KUMAR</div>
+  <nav class="navbar" aria-label="Primary navigation">
+    <a href="#hero" class="logo">SUMIT KUMAR</a>
     <div class="links">
       <a href="#about">ABOUT</a>
+      <a href="#skills">STACK</a>
       <a href="#projects">PROJECTS</a>
       <a href="#experience">TRACE</a>
       <a href="#contact">CONTACT</a>
     </div>
   </nav>
 
-  <div class="content">
+  <main class="content">
     <section id="hero">
       <div class="hero-content">
-        <h1>BUILDING SCALABLE<br>SYSTEMS FOR<br>GAMING & AR</h1>
+        <div class="hero-eyebrow">LEAD AI ENGINEER &middot; DUBLIN, IRELAND</div>
+        <h1>BUILDING SCALABLE<br>AI PLATFORMS &amp;<br>AGENTIC SYSTEMS</h1>
+        <p class="subtitle">Engineering leader with 13+ years architecting multi-tenant LLM gateways, durable agent runtimes, developer platforms, and real-time spatial &amp; computer vision systems.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="hero-btn hero-btn-primary">SELECTED WORK &darr;</a>
+          <a href="#experience" class="hero-btn">EXPERIENCE TRACE &darr;</a>
+        </div>
       </div>
     </section>
 
     <section id="about">
+      <!-- Content will be injected here -->
+    </section>
+
+    <section id="skills">
       <!-- Content will be injected here -->
     </section>
 
@@ -44,12 +59,12 @@
     <section id="contact">
       <!-- Content will be injected here -->
     </section>
-  </div>
+  </main>
 
   <!-- Project Modal -->
-  <div id="project-modal" class="modal hidden">
+  <div id="project-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-content">
-      <span class="close-modal">&times;</span>
+      <button type="button" class="close-modal" aria-label="Close project details">&times;</button>
       <div id="modal-body">
         <!-- Dynamic Content -->
       </div>
