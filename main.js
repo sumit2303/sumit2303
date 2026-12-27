@@ -85,13 +85,13 @@ function renderAiGatewayDiagram() {
 
         <!-- Column 1: Clients & Squads -->
         <rect x="24" y="64" width="150" height="148" fill="#f7f7f7" stroke="#000000" stroke-width="1.2" stroke-dasharray="4 3" />
-        <text x="99" y="84" text-anchor="middle" font-size="10" font-weight="700">20+ DELIVERY TEAMS</text>
+        <text x="99" y="84" text-anchor="middle" font-size="10" font-weight="700">DELIVERY TEAMS</text>
         <rect x="38" y="98" width="122" height="30" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
         <text x="99" y="117" text-anchor="middle" font-size="10">Internal Squads</text>
         <rect x="38" y="136" width="122" height="30" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
         <text x="99" y="155" text-anchor="middle" font-size="10">Client Solutions</text>
         <rect x="38" y="174" width="122" height="26" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
-        <text x="99" y="191" text-anchor="middle" font-size="9">100+ Virtual Keys</text>
+        <text x="99" y="191" text-anchor="middle" font-size="9">Virtual Keys</text>
 
         <!-- Arrow 1 -> 2 -->
         <line x1="174" y1="138" x2="216" y2="138" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
@@ -133,7 +133,7 @@ function renderAiGatewayDiagram() {
         <rect x="684" y="130" width="196" height="26" fill="#f4f4f4" stroke="#000000" stroke-width="1" />
         <text x="782" y="147" text-anchor="middle" font-size="9.5">Retries &middot; HITL &middot; Sandboxing</text>
         <rect x="684" y="164" width="196" height="26" fill="#f4f4f4" stroke="#000000" stroke-width="1" />
-        <text x="782" y="181" text-anchor="middle" font-size="9.5">MCP Servers &amp; EXLMem</text>
+        <text x="782" y="181" text-anchor="middle" font-size="9.5">MCP Servers &amp; Memory</text>
         <text x="782" y="210" text-anchor="middle" font-size="8.5" fill="#555555">Gateway-Only Egress Isolation</text>
 
         <!-- Bidirectional Link Providers <-> Agent Runtime (via dashed egress line below) -->
@@ -149,7 +149,7 @@ function renderAiGatewayDiagram() {
         <rect x="440" y="279" width="144" height="28" fill="#ffffff" stroke="#000000" stroke-width="1" />
         <text x="512" y="297" text-anchor="middle" font-size="9.5">ClickHouse Analytics</text>
         <rect x="598" y="279" width="136" height="28" fill="#ffffff" stroke="#000000" stroke-width="1" />
-        <text x="666" y="297" text-anchor="middle" font-size="9.5">EXLMem vs. Mem0</text>
+        <text x="666" y="297" text-anchor="middle" font-size="9.5">Agent Memory Evals</text>
         <rect x="748" y="279" width="134" height="28" fill="#ffffff" stroke="#000000" stroke-width="1" />
         <text x="815" y="297" text-anchor="middle" font-size="9.5">Jenkins / Terraform</text>
 

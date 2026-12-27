@@ -144,7 +144,7 @@ Previously spent four years at <strong>DIGIT, A Scopely Studio</strong> (Star Tr
             ctaLabel: "INSPECT ↗",
             description: "Multi-tenant <strong>LiteLLM</strong> gateway on <strong>AWS EKS</strong> with virtual-key RBAC, <strong>Bedrock Guardrails</strong>, <strong>Temporal</strong> HITL workers, <strong>MCP</strong> connectors, and <strong>ClickHouse + Langfuse</strong> telemetry.",
             stats: [
-                { label: "Scale", value: "100+ Seats / 20+ Teams" },
+                { label: "Scope", value: "Multi-Tenant" },
                 { label: "Pattern", value: "Zero-Trust & HITL" }
             ]
         },
