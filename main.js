@@ -186,8 +186,11 @@ function openProjectModal(projectId, triggerEl) {
     } else if (project.diagram === 'ai-gateway') {
         mediaContent = renderAiGatewayDiagram();
     } else if (project.images && project.images.length > 0) {
+        const galleryClass = project.galleryLayout === 'wide'
+            ? 'modal-gallery-wide'
+            : (project.images.length === 3 ? 'modal-gallery-portrait' : '');
         mediaContent = `
-            <div class="modal-gallery ${project.images.length === 3 ? 'modal-gallery-portrait' : ''}">
+            <div class="modal-gallery ${galleryClass}">
                 ${project.images.map(img => `
                     <figure class="modal-figure">
                         <img src="${img.src}" alt="${img.caption}" loading="lazy" />

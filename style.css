@@ -645,6 +645,14 @@ h1 {
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
 }
 
+.modal-gallery-wide {
+    grid-template-columns: 1fr;
+}
+
+.modal-gallery-wide .modal-figure img {
+    max-height: none;
+}
+
 .modal-figure {
     border: 1px solid var(--text-color);
     background: #fafafa;

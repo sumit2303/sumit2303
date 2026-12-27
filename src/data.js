@@ -150,7 +150,7 @@ Previously spent four years at <strong>DIGIT, A Scopely Studio</strong> (Star Tr
         },
         {
             id: "02",
-            title: "AkshAR — 3D Tabletop AR & Scene Pipeline",
+            title: "AkshAR — 3D Tabletop AR for Kids Learning",
             tech: "Flutter, ARCore / Filament, ARKit / SceneKit, MLX (FLUX), TripoSR, Blender",
             ctaLabel: "INSPECT ↗",
             link: { label: "VISIT AKSH.AR ↗", url: "https://aksh.ar" },
@@ -168,18 +168,18 @@ Previously spent four years at <strong>DIGIT, A Scopely Studio</strong> (Star Tr
         {
             id: "03",
             title: "Generative AI Architect Agent",
-            tech: "Python, Local Llama 3, RAG, Stable Diffusion, ControlNet",
+            tech: "Python, FastAPI, LLM Agents, CP-SAT Solver, RAG, Three.js / GLB",
             ctaLabel: "INSPECT ↗",
+            galleryLayout: "wide",
             images: [
-                { src: "./media/architect/exterior.png", caption: "ControlNet Exterior Concept Render" },
-                { src: "./media/architect/floor_plan_ground_floor.png", caption: "Generated Ground Floor Layout" },
-                { src: "./media/architect/floor_plan_first_floor.png", caption: "Generated First Floor Layout" },
-                { src: "./media/architect/interior_rooftop_pool.png", caption: "Interior / Rooftop Concept Render" }
+                { src: "./media/architect/studio_modern_g1.png", caption: "Prompt-to-3D Studio — 30×40 Modern G+1 with Live 2D Plan & QA" },
+                { src: "./media/architect/studio_cutaway_3d.png", caption: "Interactive 3D Ground Floor Cutaway & Synchronized Blueprint" },
+                { src: "./media/architect/studio_luxury_villa.png", caption: "40×60 4BHK G+2 Luxury Villa — Multi-Stage Solver & 3D Render" }
             ],
-            description: "Local-first multimodal agent combining <strong>Llama 3</strong> and <strong>RAG</strong> for code-validated floor plans with <strong>ControlNet &amp; Stable Diffusion</strong> concept renders.",
+            description: "Prompt-driven 3D architectural engine pairing <strong>LLM agents</strong>, <strong>RAG</strong> building-code compliance, a <strong>CP-SAT spatial solver</strong>, and live <strong>Three.js / GLB</strong> 3D synthesis.",
             stats: [
-                { label: "Focus", value: "Local Multimodal AI" },
-                { label: "Status", value: "Prototype Built" }
+                { label: "Engine", value: "LLM + CP-SAT + 3D" },
+                { label: "Output", value: "Interactive GLB" }
             ]
         },
         {
